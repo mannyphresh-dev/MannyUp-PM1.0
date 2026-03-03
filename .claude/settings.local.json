@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(npx:*)",
+      "WebFetch(domain:blog.logrocket.com)",
+      "WebFetch(domain:docs.desishub.com)",
+      "WebFetch(domain:www.chetanverma.com)",
+      "Bash(npm install:*)",
+      "Bash(ls:*)",
+      "Bash(curl:*)",
+      "Bash(npm run:*)",
+      "Bash(git:*)",
+      "Bash(gh:*)",
+      "Bash(brew:*)"
+    ]
+  }
+}
